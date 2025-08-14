@@ -24,7 +24,7 @@ Follow these steps to set up the project on your local machine:
    Clone the entire AIML repository and navigate to the Face Recognition directory:
 
    ```bash
-   git clone https://github.com/jaikanthh/AIML.git
+   git clone https://github.com/sujeethhh/Face-Detection.git
    cd AIML/Face\ Recognition
    ```
 
@@ -90,5 +90,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 ## Contact
 
 For questions, suggestions, or issues, please reach out:  
-- GitHub: [jaikanthh](https://github.com/jaikanthh)  
-- Email: [Jaikanth](mailto:jaikanthkamisetti@gmail.com)
+- GitHub: [jaikanthh](https://github.com/sujeethhh)  
+- Email: [Jaikanth](mailto:sujeeth.godavarthi@gmail.com)

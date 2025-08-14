@@ -90,5 +90,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 ## Contact
 
 For questions, suggestions, or issues, please reach out:  
-- GitHub: [jaikanthh](https://github.com/sujeethhh)  
-- Email: [Jaikanth](mailto:sujeeth.godavarthi@gmail.com)
+- GitHub: [sujeethhh](https://github.com/sujeethhh)  
+- Email: [Sujeeth](mailto:sujeeth.godavarthi@gmail.com)
